@@ -1,0 +1,5 @@
+- do tests
+- approve changes
+- merge to master
+- set tag as new version
+- publish plugin to wp org and wpcraft.ru
