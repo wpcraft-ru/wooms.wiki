@@ -3,4 +3,7 @@
 - используем namespace
 - стараемся работать с методами объектов WooCommerce
 
-Чек лист по релизам https://github.com/wpcraft-ru/wooms/wiki/Release
+
+# Чек лист по релизам
+
+https://github.com/wpcraft-ru/wooms/wiki/Release
