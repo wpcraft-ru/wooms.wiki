@@ -1,5 +1,5 @@
-- do tests
-- approve changes
-- merge to master
-- set tag as new version
-- publish plugin to wp org and wpcraft.ru
+- сделать тесты https://wooms.wpcraft.ru/
+- обновить метки тестов по версиям WP, WooCommerce & PHP
+- слить весь код в мастер ветки
+- поставить метку и прописать чейнджлог https://github.com/wpcraft-ru/wooms/releases
+- опубиковать на wp org и wpcraft.ru
