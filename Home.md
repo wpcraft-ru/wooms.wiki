@@ -4,6 +4,8 @@
 1. стараемся работать с объектами и методами WooCommerce там где это возможно
 
 
-# Чек лист по релизам
+# Инструкции и документация
 
-https://github.com/wpcraft-ru/wooms/wiki/Release
+- [Диагностика проблем - общие рекомендации по сборку информации для первичной диагностики](https://github.com/wpcraft-ru/wooms/wiki/Diagnostics)
+
+- [Чек лист по релизу](https://github.com/wpcraft-ru/wooms/wiki/Release)
