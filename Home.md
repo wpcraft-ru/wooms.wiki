@@ -8,4 +8,6 @@
 
 - [Диагностика проблем - общие рекомендации по сборку информации для первичной диагностики](https://github.com/wpcraft-ru/wooms/wiki/Diagnostics)
 
+- [Мультисклад](https://github.com/wpcraft-ru/wooms/wiki/MultiWarehouse)
+
 - [Чек лист по релизу](https://github.com/wpcraft-ru/wooms/wiki/Release)
