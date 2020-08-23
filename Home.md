@@ -1,11 +1,5 @@
 # Интеграция МойСклад (ERP/CRM) и Интернет-магазинов WooCommerce (WordPress)
 
-## Ссылки
-- изменения (changelog) [https://github.com/wpcraft-ru/wooms/releases](https://github.com/wpcraft-ru/wooms/releases)
-- код [https://github.com/wpcraft-ru/wooms](https://github.com/wpcraft-ru/wooms)
-- базовая поддержка и разработка [https://github.com/wpcraft-ru/wooms/issues](https://github.com/wpcraft-ru/wooms/issues)
-- расширенная поддержка [https://wpcraft.ru/contacts/](https://wpcraft.ru/contacts/)
-
 ## Инструкции и документация
 
 - [Первые шаги](https://github.com/wpcraft-ru/wooms/wiki/GettingStarted)
@@ -17,6 +11,13 @@
 - [Мультисклад](https://github.com/wpcraft-ru/wooms/wiki/MultiWarehouse)
 
 - [Чек лист по релизу](https://github.com/wpcraft-ru/wooms/wiki/Release)
+
+## Ссылки
+- изменения (changelog) [https://github.com/wpcraft-ru/wooms/releases](https://github.com/wpcraft-ru/wooms/releases)
+- код [https://github.com/wpcraft-ru/wooms](https://github.com/wpcraft-ru/wooms)
+- базовая поддержка и разработка [https://github.com/wpcraft-ru/wooms/issues](https://github.com/wpcraft-ru/wooms/issues)
+- расширенная поддержка [https://wpcraft.ru/contacts/](https://wpcraft.ru/contacts/)
+
 
 ## Требования к разработке
 1. соблюдаем код стайл PSR-1, PSR-2, WooCommerce, WordPress - именно в таком порядке.
