@@ -43,6 +43,8 @@
 ![image](https://user-images.githubusercontent.com/1852897/90982963-6d8a4780-e573-11ea-9d56-afd06526c1f1.png)
 
 
-
-
 ## Если что то пошло не так?
+1. Можно изучить документацию и возможно найти ответ на свой вопрос https://github.com/wpcraft-ru/wooms/wiki
+2. Для бесплатной версии поддержка доступна в рамках GitHub трекера https://github.com/wpcraft-ru/wooms/issues
+3. Для расширенной версии доступна приоритетная поддержка, куда можно задать вопросы и получить решения проблем https://wpcraft.ru/contacts/
+4. Все запросы по доработкам лучше писать также в GitHub трекер https://github.com/wpcraft-ru/wooms/issues, но можно и в поддержку
