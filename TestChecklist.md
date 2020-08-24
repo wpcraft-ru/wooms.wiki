@@ -5,7 +5,7 @@
 ## Сброс
 
 1. Деактивировать оба плагина
-1. Удалить все данные через DevTools https://wooms.wpcraft.ru/wp-admin/admin.php?page=premmerce-dev-toolsclean_database
+2. Удалить все данные через DevTools https://wooms.wpcraft.ru/wp-admin/admin.php?page=premmerce-dev-toolsclean_database
 
 ## Тест базовой версии
 
