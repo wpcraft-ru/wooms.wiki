@@ -12,7 +12,7 @@
 
 - [Мультисклад](https://github.com/wpcraft-ru/wooms/wiki/MultiWarehouse)
 
-- [Чек лист по релизу](https://github.com/wpcraft-ru/wooms/wiki/Release)
+
 
 ## Ссылки
 - изменения (changelog) [https://github.com/wpcraft-ru/wooms/releases](https://github.com/wpcraft-ru/wooms/releases)
@@ -21,7 +21,7 @@
 - расширенная поддержка [https://wpcraft.ru/contacts/](https://wpcraft.ru/contacts/)
 
 
-## Требования к разработке
-1. соблюдаем код стайл PSR-1, PSR-2, WooCommerce, WordPress - именно в таком порядке.
-1. используем namespace
-1. стараемся работать с объектами и методами WooCommerce там где это возможно
+## Разработка
+- [Требования к разработке](https://github.com/wpcraft-ru/wooms/wiki/DevelopmentRequirements)
+- [Чек лист по релизу](https://github.com/wpcraft-ru/wooms/wiki/Release)
+
