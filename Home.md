@@ -24,4 +24,5 @@
 ## Разработка
 - [Требования к разработке](https://github.com/wpcraft-ru/wooms/wiki/DevelopmentRequirements)
 - [Чек лист по релизу](https://github.com/wpcraft-ru/wooms/wiki/Release)
+- [Чек лист по тестированию](https://github.com/wpcraft-ru/wooms/wiki/TestChecklist)
 
