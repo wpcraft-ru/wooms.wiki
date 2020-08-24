@@ -2,7 +2,7 @@
 Обычно делается при каждом релизе или при обновлении зависимостей типа WordPress/WooCommerce.
 
 
-## Подготовка
+## Сброс
 
 1. Деактивировать оба плагина
 1. Удалить все данные через DevTools https://wooms.wpcraft.ru/wp-admin/admin.php?page=premmerce-dev-toolsclean_database
