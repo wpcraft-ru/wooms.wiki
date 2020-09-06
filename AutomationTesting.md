@@ -1,3 +1,5 @@
 # Автоматизация тестов
 
-Задачи по которым надо написать тесты, есть тут https://github.com/wpcraft-ru/wooms/issues?q=label%3Aneed-tests+
+Задачи по которым надо написать тесты, есть тут:
+
+https://github.com/wpcraft-ru/wooms/issues?q=label%3Aneed-tests+
