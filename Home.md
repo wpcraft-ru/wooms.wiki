@@ -14,6 +14,7 @@
 
 - [Мультисклад](https://github.com/wpcraft-ru/wooms/wiki/MultiWarehouse)
 
+- [Прочие кейсы](https://github.com/wpcraft-ru/wooms/issues?q=label%3Acases+)
 
 
 ## Ссылки
