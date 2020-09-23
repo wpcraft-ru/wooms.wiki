@@ -8,6 +8,8 @@
 
 - [Вариативные продукты (товары) и вариации (модификации в МойСклад)](https://github.com/wpcraft-ru/wooms/wiki/variable-products)
 
+- [Дополнительные поля и атрибуты](https://github.com/wpcraft-ru/wooms/wiki/AdditionalAttributes)
+
 - [Диагностика проблем - общие рекомендации по сборку информации для первичной диагностики](https://github.com/wpcraft-ru/wooms/wiki/Diagnostics)
 
 - [Не загружаются изображения (картинки) для продуктов (товаров)](https://github.com/wpcraft-ru/wooms/wiki/ImagesNotLoaded)
