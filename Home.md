@@ -14,6 +14,8 @@
 
 - [Не загружаются изображения (картинки) для продуктов (товаров)](https://github.com/wpcraft-ru/wooms/wiki/ImagesNotLoaded)
 
+- [Управление Заказами](https://github.com/wpcraft-ru/wooms/wiki/OrderManagement)
+
 - [Мультисклад](https://github.com/wpcraft-ru/wooms/wiki/MultiWarehouse)
 
 - [Прочие кейсы](https://github.com/wpcraft-ru/wooms/issues?q=label%3Acases+)
