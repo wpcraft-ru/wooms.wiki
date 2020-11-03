@@ -16,7 +16,7 @@
 
 - [Управление Заказами](https://github.com/wpcraft-ru/wooms/wiki/OrderManagement)
 
-- [Мультисклад](https://github.com/wpcraft-ru/wooms/wiki/MultiWarehouse)
+- [Мультисклад - хранение и вывод остатков по множеству складов](https://github.com/wpcraft-ru/wooms/wiki/MultiWarehouse)
 
 - [Прочие кейсы](https://github.com/wpcraft-ru/wooms/issues?q=label%3Acases+)
 
