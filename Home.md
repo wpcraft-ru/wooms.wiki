@@ -18,6 +18,8 @@
 
 - [Мультисклад - хранение и вывод остатков по множеству складов](https://github.com/wpcraft-ru/wooms/wiki/MultiWarehouse)
 
+- [Мультисклад - остатки и скрытие продуктов с учетом множества складов](https://github.com/wpcraft-ru/wooms/wiki/StockMultiStore)
+
 - [Прочие кейсы](https://github.com/wpcraft-ru/wooms/issues?q=label%3Acases+)
 
 
