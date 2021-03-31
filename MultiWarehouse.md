@@ -17,7 +17,8 @@
 
 # заготовка 
 
-https://gist.github.com/uptimizt/50b3e7ccb3a0bfe61ff81cca8fe6e224
+- раз https://gist.github.com/uptimizt/50b3e7ccb3a0bfe61ff81cca8fe6e224
+- два https://github.com/evgrezanov/WooMS-Multi-Warehouse/blob/main/MultiWH.php
 
 # пример настройки множества складов через ACF
 
