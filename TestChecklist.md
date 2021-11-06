@@ -27,3 +27,11 @@
 - включаем базовый плагин и проверка базовых опций
 - включаем расширенный плагин и проверка доп опций
 - смотрим лог на предмет ошибок
+
+
+# Релиз
+Если все ок 
+- делаем релиз XT https://github.com/uptimizt/wooms-extra/releases
+- заливаем XT в https://wpcraft.ru/product/wooms-xt/
+- делаем релиз базы https://github.com/wpcraft-ru/wooms/releases
+- пушим релиз базы в SVN WP
