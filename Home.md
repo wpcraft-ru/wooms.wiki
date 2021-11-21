@@ -4,6 +4,8 @@
 
 - [Первые шаги](https://github.com/wpcraft-ru/wooms/wiki/GettingStarted)
 
+- [Как писать вопросы и проблемы? Чтобы решение было быстрее...](https://github.com/wpcraft-ru/wooms/wiki/HowAsk)
+
 - [Выбор склада и групп продуктов (товаров)](https://github.com/wpcraft-ru/wooms/wiki/WarehouseAndProductGroups)
 
 - [Вариативные продукты (товары) и вариации (модификации в МойСклад)](https://github.com/wpcraft-ru/wooms/wiki/variable-products)
