@@ -12,7 +12,7 @@
 - детали тут https://wpcraft.ru/wooms-moysklad-woocommerce-wordpress/
 - включен доступ к обновлениям и доработкам на 1 год
 - поддержка по запросу через почту от наших экспертов
-- поддержку можно получать через почту https://wpcraft.ru/wordpress/hosting/
+- поддержку можно получать через почту https://wpcraft.ru/contacts/
 - продление подписки со скидкой 50%
 
 ## WPCraft Club
