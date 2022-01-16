@@ -9,8 +9,8 @@
 
 - Деактивировать оба плагина
 - Удалить все данные 
-  * о товарах
-  * о заказах
+  * о товарах https://wooms.local/wp-admin/edit.php?post_type=product
+  * о заказах https://wooms.local/wp-admin/edit.php?post_type=shop_order
 
 
 
