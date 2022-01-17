@@ -41,7 +41,7 @@
 
 
 # Тест обновлений и базовой версии
-- тут https://wooms-free-test.bizio.site/
+- тут https://wooms-free-test.bizio.site/wp-admin/admin.php?page=moysklad
 - очистка
 - перезапуск синка
 
