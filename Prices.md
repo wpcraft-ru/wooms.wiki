@@ -9,7 +9,7 @@
 ## WooMS XT (Extra) - с 2022 года бесплатно
 - детали тут https://github.com/wpcraft-ru/wooms/wiki/2022
 - тут много доп опций, которые образовались по ходу практики и понимания что нужно Клиентам чаще всего
-- брать тут https://wpcraft.ru/product/wooms-xt/ 
+- брать тут https://github.com/wpcraft-ru/wooms-extra/releases
 - детали тут https://wpcraft.ru/wooms-moysklad-woocommerce-wordpress/
 - включен доступ к обновлениям и доработкам на 1 год
 - поддержка по запросу через почту от наших экспертов
