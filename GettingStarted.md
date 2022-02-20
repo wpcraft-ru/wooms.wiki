@@ -51,7 +51,7 @@
 
 ## Если что то пошло не так?
 1. Можно изучить документацию и возможно найти ответ на свой вопрос https://github.com/wpcraft-ru/wooms/wiki
-2. Для бесплатной версии поддержка доступна от сообщества в рамках GitHub трекера https://github.com/wpcraft-ru/wooms/issues
+2. Для бесплатной версии поддержка доступна от сообщества в рамках GitHub https://github.com/wpcraft-ru/wooms/discussions
 3. Про платные опции тут https://github.com/wpcraft-ru/wooms/wiki/2022
 4. Найм разработчиков тут https://github.com/wpcraft-ru/wooms/wiki/Hire-Developer
 
