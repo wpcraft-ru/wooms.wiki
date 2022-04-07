@@ -11,7 +11,9 @@
 ## удаляем все данные
 
 ### отключаем плагин WooMS 
-- отключаем все базовые опции (так чтобы работали только базовые продукты без остатков) https://wooms.wpcraft.ru/wp-admin/admin.php?page=mss-settings
+- отключаем все базовые опции (так чтобы работали только базовые продукты без остатков) 
+  - тут https://wooms.wpcraft.ru/wp-admin/admin.php?page=mss-settings
+  - оставляем только опцию Использование UUID
 - отключаем плагин WooMS тут https://wooms.wpcraft.ru/wp-admin/plugins.php
 - удаляем все данные тут https://wooms.wpcraft.ru/wp-admin/admin.php?page=premmerce-dev-toolsclean_database 
 
