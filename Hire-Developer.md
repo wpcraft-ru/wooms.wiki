@@ -9,6 +9,7 @@
 - если нужны междунарожные прогеры https://www.fiverr.com/ 
 
 ## Есть проверенные разработчики кто в теме
+- Оля https://t.me/gleckler
 - Алекс https://t.me/aaharonyan
 - Женя https://t.me/redmonkey73
 
