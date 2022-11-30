@@ -6,7 +6,6 @@
 - что то более менее популярное https://www.fl.ru/
 - что то еще про РФ https://freelance.ru/
 - тут тоже может кто то помочь https://freelance.habr.com/
-- если нужны междунарожные прогеры https://www.fiverr.com/ 
 
 ## Есть проверенные разработчики кто в теме
 - Оля https://t.me/gleckler
