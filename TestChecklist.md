@@ -6,7 +6,7 @@
 
 
 # Тест на демо сайта - DoD - смок тесты
-тут https://wooms.wpcraft.ru/wp-admin/
+тут https://wmstst.wpcraft.ru/wp-admin/
 
 ## удаляем все данные
 
