@@ -1,4 +1,3 @@
 - [Документация](https://github.com/wpcraft-ru/wooms/wiki)
 - [[Первые шаги|GettingStarted]]
-- [Стратегия 2022](2022)
 - [Найм разработчиков](Hire-Developer)
