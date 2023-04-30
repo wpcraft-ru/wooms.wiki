@@ -11,7 +11,6 @@
 - Артем @artikus13
 - Оля https://t.me/gleckler
 - Женя https://t.me/redmonkey73
-- Алекс https://t.me/aaharonyan
 
 
 ## Обратиться к автору
