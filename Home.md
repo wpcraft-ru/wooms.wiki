@@ -3,6 +3,7 @@
 ## метки
 - need-addon - означает что такая задача может быть решена только через дополнительный плагин https://github.com/wpcraft-ru/wooms/labels/need-addon
 - qa - вопросы ответы https://github.com/wpcraft-ru/wooms/labels/qa
+- help-wanted - задача может быть решена через разработчиков или за оплату https://github.com/wpcraft-ru/wooms/labels/help%20wanted
 
 ## Инструкции и документация
 
