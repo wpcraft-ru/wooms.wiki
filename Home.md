@@ -1,5 +1,8 @@
 # Интеграция МойСклад (ERP/CRM) и Интернет-магазинов WooCommerce (WordPress)
 
+## метки
+- need-addon - означает что такая задача может быть решена только через дополнительный плагин https://github.com/wpcraft-ru/wooms/labels/need-addon
+
 ## Инструкции и документация
 
 - [Первые шаги](https://github.com/wpcraft-ru/wooms/wiki/GettingStarted)
