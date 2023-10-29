@@ -1,7 +1,7 @@
 # Интеграция МойСклад (ERP/CRM) и Интернет-магазинов WooCommerce (WordPress)
 
 ## Метки и что они означают
-- need-addon - означает что такая задача может быть решена только через дополнительный плагин https://github.com/wpcraft-ru/wooms/labels/need-addon
+- [need plugin addon](https://github.com/wpcraft-ru/wooms/labels/need%20plugin%20addon) - означает что такая задача может быть решена только через дополнительный плагин
 - qa - вопросы ответы https://github.com/wpcraft-ru/wooms/labels/qa
 - help-wanted - задача может быть решена через разработчиков или за оплату https://github.com/wpcraft-ru/wooms/labels/help%20wanted
 
