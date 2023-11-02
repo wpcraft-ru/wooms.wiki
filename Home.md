@@ -5,6 +5,8 @@
 - qa - вопросы ответы https://github.com/wpcraft-ru/wooms/labels/qa
 - help-wanted - задача может быть решена через разработчиков или за оплату https://github.com/wpcraft-ru/wooms/labels/help%20wanted
 
+В целом работает принцип OpenSource https://github.com/wpcraft-ru/wooms/wiki/OpenSource
+
 ## Инструкции и документация
 
 - [Первые шаги](https://github.com/wpcraft-ru/wooms/wiki/GettingStarted)
