@@ -11,4 +11,6 @@
 
 
 ## Вы можете платить за доработки
-
+- Делайте сами
+- Нанимайте разработчиков https://github.com/wpcraft-ru/wooms/wiki/Hire-Developer
+- Нанимайте профессионалов https://wpcraft.ru/wooms/
