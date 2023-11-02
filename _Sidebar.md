@@ -1,3 +1,4 @@
 - [Документация](https://github.com/wpcraft-ru/wooms/wiki)
 - [[Первые шаги|GettingStarted]]
 - [Найм разработчиков](Hire-Developer)
+- [OpenSource](OpenSource)
