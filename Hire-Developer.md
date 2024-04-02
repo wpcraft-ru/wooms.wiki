@@ -2,15 +2,14 @@
 
 ## Есть фриланс биржы где можно найти кого угодно за любые цены
 
-- дешево и сердито https://kwork.ru/
-- что то более менее популярное https://www.fl.ru/
-- что то еще про РФ https://freelance.ru/
-- тут тоже может кто то помочь https://freelance.habr.com/
+- дешево и сердито [https://kwork.ru/](https://wpcraft.ru/go/wordpress-kwork/)
+- другие популярные фриланс биржы https://wpcraft.ru/freelance-wordpress-woocommerce/
+
 
 ## Есть проверенные разработчики кто в теме
 - Артем @artikus13
-- Оля https://t.me/gleckler
 - Женя https://t.me/redmonkey73
+- Оля https://t.me/gleckler
 
 
 ## Обратиться к автору
